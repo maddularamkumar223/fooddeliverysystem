@@ -1,0 +1,23 @@
+.container article{
+    /* height: 500px; */
+    width: 300px;
+    border: solid;
+    padding-bottom: 10px;
+    border-radius: 22px;
+    img{
+        height: 250px;
+        width: 100%;
+        border-radius: 20px 20px 0 0;
+        margin-bottom: 5px;
+    }
+    button{
+        width: 80%;
+        border-radius: 20px;
+        padding: 5px;
+        margin-left: 35px;
+    }
+    p{
+        font-size: 20px;
+        padding-left: 10px;
+    }
+}

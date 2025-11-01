@@ -1,0 +1,26 @@
+Food delivery system
+
+1. Pages
+	1. Register Page
+		
+		1. Name
+		2. Email
+		3. Contact
+		4. Gender
+		5. Dob
+	2. Login page
+	3. Home page
+	4. cart Page
+	5. Veg page
+	6. non-veg page
+
+2. features
+	1. add to cart
+	2. Athuntation
+	3. Add the food through the frontend
+	4. Payment 
+	5. location
+
+	
+
+
